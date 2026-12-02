@@ -2,7 +2,7 @@
 
 **A search that runs every week is not twelve tests. It is twelve tests a week, forever.** Correcting today's findings across today's twelve is a lie if twelve more were tested last week. At a nominal 5% threshold roughly one look in twenty clears by chance, so an automated edge-hunter without a cumulative tally does not find edges — it manufactures them on a schedule, with clean intervals and good prose.
 
-**95 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.77** before it means what it says.
+**97 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.77** before it means what it says.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -13,6 +13,7 @@
 | opener-study | 4 |
 | ratings-residual | 3 |
 | nightly-form | 3 |
+| model-review-2026-12-02 | 2 |
 
 | # | Search | Hypothesis | Seasons | Tested | Outcome |
 |---:|:---|:---|:---|:---|:---|
@@ -111,6 +112,8 @@
 | 93 | nightly-form | form-ratings-vs-close | 2022, 2023, 2024, 2025 | 2026-10-09 | no demonstrated edge; slope +0.0018, SE 0.0328, n = 3,126 games over 65 clusters, corrected interval [-0.1119, +0.1155]; registered POSITIVE, pays at +0.136, detects 0.141; 2025 alone -0.0114 (n = 806). |
 | 94 | nightly-form | form-ratings-vs-open | 2022, 2023, 2024, 2025 | 2026-10-09 | no demonstrated edge; slope +0.0071, SE 0.0356, n = 3,117 games over 65 clusters, corrected interval [-0.1163, +0.1305]; registered POSITIVE, pays at +0.140, detects 0.153; 2025 alone -0.0143 (n = 806). |
 | 95 | nightly-form | qb-change-vs-close | 2022, 2023, 2024, 2025 | 2026-10-09 | no demonstrated edge; slope -0.0559, SE 0.5231, n = 2,322 games over 59 clusters, corrected interval [-1.8695, +1.7578]; registered NEGATIVE, pays at -1.500, detects 2.254; 2025 alone +0.4820 (n = 628). |
+| 96 | model-review-2026-12-02 | H1 market-disagreement guard (drop question above 15% edge) | 2026 | 2026-12-02 | Neither ships. H1: no frozen edge above 8.4% in 538,894 rows, so the guard dropped nothing (paired +0.00 over 16 games). H2: paired -6.20 units over 16 games, per game -1.219 to +0.444; no demonstrated edge. |
+| 97 | model-review-2026-12-02 | H2 road alternate-spread tail cut (away 10+ past consensus) | 2026 | 2026-12-02 | Neither ships. H1: no frozen edge above 8.4% in 538,894 rows, so the guard dropped nothing (paired +0.00 over 16 games). H2: paired -6.20 units over 16 games, per game -1.219 to +0.444; no demonstrated edge. |
 
 The correction is Bonferroni on the cumulative count — conservative on purpose. Holm and Benjamini-Hochberg need every p-value in hand at once, and this lab's tests arrive one week at a time over a season. A correction that can be computed incrementally and is slightly too wide beats one that is exactly right and cannot be computed until the season is over.
 
