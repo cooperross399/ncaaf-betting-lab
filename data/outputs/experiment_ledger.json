@@ -1231,6 +1231,24 @@
         2025
       ],
       "outcome": "no demonstrated edge; slope -0.0559, SE 0.5231, n = 2,322 games over 59 clusters, corrected interval [-1.8695, +1.7578]; registered NEGATIVE, pays at -1.500, detects 2.254; 2025 alone +0.4820 (n = 628)."
+    },
+    {
+      "search": "model-review-2026-12-02",
+      "name": "H1 market-disagreement guard (drop question above 15% edge)",
+      "tested_on": "2026-12-02",
+      "seasons": [
+        2026
+      ],
+      "outcome": "Neither ships. H1: no frozen edge above 8.4% in 538,894 rows, so the guard dropped nothing (paired +0.00 over 16 games). H2: paired -6.20 units over 16 games, per game -1.219 to +0.444; no demonstrated edge."
+    },
+    {
+      "search": "model-review-2026-12-02",
+      "name": "H2 road alternate-spread tail cut (away 10+ past consensus)",
+      "tested_on": "2026-12-02",
+      "seasons": [
+        2026
+      ],
+      "outcome": "Neither ships. H1: no frozen edge above 8.4% in 538,894 rows, so the guard dropped nothing (paired +0.00 over 16 games). H2: paired -6.20 units over 16 games, per game -1.219 to +0.444; no demonstrated edge."
     }
   ]
 }
