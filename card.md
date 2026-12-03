@@ -1,10 +1,10 @@
-# NCAAF card — 2026-12-02
+# NCAAF card — 2026-12-03
 
 This card is **accumulating evidence, not making recommendations.**
 
 Shapes fitted on 3,864 finished FBS-vs-FBS games, 2021-2025: 9 of 10 spread buckets and 6 of 6 total buckets carry enough games. Below the floor, so fixtures there get no opinion: spread -60 to -24 (56 games).
 
-**No NCAAF games were priced for 2026-12-02.** That is an absence, not a fault, and not a no-value call.
+**No NCAAF games were priced for 2026-12-03.** That is an absence, not a fault, and not a no-value call.
 
 ## The accounting identity
 
@@ -12,13 +12,13 @@ Shapes fitted on 3,864 finished FBS-vs-FBS games, 2021-2025: 9 of 10 spread buck
 
 ## Forward evidence
 
-0 opinion(s) frozen for 2026-12-02; 538,894 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
+0 opinion(s) frozen for 2026-12-03; 538,894 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
 
 ## Form and quarterbacks — context, not an opinion
 
 Refitted this run from every finished FBS-vs-FBS game, recent games weighing most. **These numbers do not move any probability above**: measured on 2022-2025 they added nothing to the closing or opening line (`data/outputs/nightly_form.md`), so they are a description of how teams are playing, not an edge.
 
-Form rating fitted on 4,628 games through 2026-12-02 06:38 UTC; home field +3.1 points.
+Form rating fitted on 4,628 games through 2026-12-03 11:03 UTC; home field +3.1 points.
 Quarterback reads come from cfbfastR's play-level file, which runs through 2026-11-29. **No free source names the coming game's starter**, and no league-wide college injury feed exists; a change flag means a different quarterback took most of the dropbacks last time out.
 
 No game on this slate resolved to the schedule.
