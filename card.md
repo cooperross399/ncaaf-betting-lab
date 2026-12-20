@@ -1,32 +1,18 @@
-# NCAAF card — 2026-12-19
+# NCAAF card — 2026-12-20
 
-**10 market(s) are allowlisted**: `alternate_spread`, `alternate_team_total`, `alternate_total_points`, `moneyline`, `moneyline_h1`, `spread`, `spread_h1`, `team_total`, `total_points`, `total_points_h1`. The approval records an owner's decision, not a measurement.
+This card is **accumulating evidence, not making recommendations.**
 
 Shapes fitted on 3,864 finished FBS-vs-FBS games, 2021-2025: 9 of 10 spread buckets and 6 of 6 total buckets carry enough games. Below the floor, so fixtures there get no opinion: spread -60 to -24 (56 games).
 
-## Slate (3 game(s) staged)
-
-Boise State Broncos @ Texas Longhorns, Iowa Hawkeyes @ Tennessee Volunteers, Texas Tech Red Raiders @ Miami Hurricanes
-
-## Selections
-
-**None.** Markets are allowlisted, but nothing cleared every bar today. That is a genuine judgement about markets that were priced and modelled.
-
-**Edge floor.** 4 selection(s) on the kept side cleared 3.5% but not 6%, and were not selected: the card selects only edges strictly above 6%.
+**No NCAAF games were priced for 2026-12-20.** That is an absence, not a fault, and not a no-value call.
 
 ## The accounting identity
 
-`priced 4,629 = no_opinion 1,098 + unrated_opponent 0 + kickoff_tbd 0 + unresolved 0 + unparseable 0 + opinions 3,531 — reconciles.`
-
-- 940 x `alternate_team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
-- 44 x `team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
-- 42 x `spread_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
-- 36 x `moneyline_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
-- 36 x `total_points_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
+`priced 0 = no_opinion 0 + unrated_opponent 0 + kickoff_tbd 0 + unresolved 0 + unparseable 0 + opinions 0 — reconciles.`
 
 ## Forward evidence
 
-3,531 opinion(s) frozen for 2026-12-19; 558,249 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
+0 opinion(s) frozen for 2026-12-20; 561,780 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
 
 > Settled 1 snapshot day(s) into the ledger.
 
@@ -34,11 +20,7 @@ Boise State Broncos @ Texas Longhorns, Iowa Hawkeyes @ Tennessee Volunteers, Tex
 
 Refitted this run from every finished FBS-vs-FBS game, recent games weighing most. **These numbers do not move any probability above**: measured on 2022-2025 they added nothing to the closing or opening line (`data/outputs/nightly_form.md`), so they are a description of how teams are playing, not an edge.
 
-Form rating fitted on 4,645 games through 2026-12-19 14:54 UTC; home field +3.1 points.
-Quarterback reads come from cfbfastR's play-level file, which runs through 2026-12-19. **No free source names the coming game's starter**, and no league-wide college injury feed exists; a change flag means a different quarterback took most of the dropbacks last time out.
+Form rating fitted on 4,648 games through 2026-12-20 15:05 UTC; home field +3.2 points.
+Quarterback reads come from cfbfastR's play-level file, which runs through 2026-12-20. **No free source names the coming game's starter**, and no league-wide college injury feed exists; a change flag means a different quarterback took most of the dropbacks last time out.
 
-| Game | Market home margin | Form home margin | Form − market | Home QB | Away QB |
-|:---|---:|---:|---:|:---|:---|
-| Boise State @ Texas | +17.5 | +3.2 | -14.3 | same (Arch Manning) | same (Maddux Madsen) |
-| Iowa @ Tennessee | +3.5 | +2.5 | -1.0 | same (George MacIntyre) | same (Hank Brown) |
-| Texas Tech @ Miami | +7.5 | +3.4 | -4.1 | same (Darian Mensah) | **changed last game** (Thomas Castellanos) |
+No game on this slate resolved to the schedule.
