@@ -1,39 +1,44 @@
-# NCAAF card — 2026-12-21
+# NCAAF card — 2026-12-22
 
 **10 market(s) are allowlisted**: `alternate_spread`, `alternate_team_total`, `alternate_total_points`, `moneyline`, `moneyline_h1`, `spread`, `spread_h1`, `team_total`, `total_points`, `total_points_h1`. The approval records an owner's decision, not a measurement.
 
 Shapes fitted on 3,864 finished FBS-vs-FBS games, 2021-2025: 9 of 10 spread buckets and 6 of 6 total buckets carry enough games. Below the floor, so fixtures there get no opinion: spread -60 to -24 (56 games).
 
-## Slate (2 game(s) staged)
+## Slate (3 game(s) staged)
 
-Appalachian State Mountaineers @ Middle Tennessee Blue Raiders, Western Michigan Broncos @ Texas State Bobcats
+Arizona State Sun Devils @ Washington Huskies, Delaware Blue Hens @ Miami (OH) RedHawks, Toledo Rockets @ Georgia Southern Eagles
 
 ## Selections
 
 **None.** Markets are allowlisted, but nothing cleared every bar today. That is a genuine judgement about markets that were priced and modelled.
 
+**Edge floor.** 9 selection(s) on the kept side cleared 3.5% but not 6%, and were not selected: the card selects only edges strictly above 6%.
+
 ## The accounting identity
 
-`priced 2,952 = no_opinion 788 + unrated_opponent 0 + kickoff_tbd 0 + unresolved 0 + unparseable 0 + opinions 2,164 — reconciles.`
+`priced 4,958 = no_opinion 1,182 + unrated_opponent 0 + kickoff_tbd 0 + unresolved 0 + unparseable 0 + opinions 3,776 — reconciles.`
 
-- 656 x `alternate_team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
-- 36 x `spread_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
-- 32 x `moneyline_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
-- 32 x `team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
-- 32 x `total_points_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
+- 978 x `alternate_team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
+- 60 x `team_total`: a team total needs the joint distribution of margin and total, which this lab has not measured
+- 52 x `spread_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
+- 46 x `moneyline_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
+- 46 x `total_points_h1`: first-half markets have no model, and no in-season half-time score source exists to settle them (`docs/build_order.md`, 1.2)
 
 ## Forward evidence
 
-2,164 opinion(s) frozen for 2026-12-21; 561,780 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
+3,776 opinion(s) frozen for 2026-12-22; 563,944 row(s) in the settled ledger. Frozen before kickoff, settled after, never repriced.
+
+> Settled 1 snapshot day(s) into the ledger.
 
 ## Form and quarterbacks — context, not an opinion
 
 Refitted this run from every finished FBS-vs-FBS game, recent games weighing most. **These numbers do not move any probability above**: measured on 2022-2025 they added nothing to the closing or opening line (`data/outputs/nightly_form.md`), so they are a description of how teams are playing, not an edge.
 
-Form rating fitted on 4,648 games through 2026-12-21 15:15 UTC; home field +3.2 points.
-Quarterback reads come from cfbfastR's play-level file, which runs through 2026-12-20. **No free source names the coming game's starter**, and no league-wide college injury feed exists; a change flag means a different quarterback took most of the dropbacks last time out.
+Form rating fitted on 4,650 games through 2026-12-22 15:14 UTC; home field +3.2 points.
+Quarterback reads come from cfbfastR's play-level file, which runs through 2026-12-21. **No free source names the coming game's starter**, and no league-wide college injury feed exists; a change flag means a different quarterback took most of the dropbacks last time out.
 
 | Game | Market home margin | Form home margin | Form − market | Home QB | Away QB |
 |:---|---:|---:|---:|:---|:---|
-| App State @ Middle Tennessee | -7.0 | +2.3 | +9.3 | same (Roman Gagliano) | same (Malachi Singleton) |
-| Western Michigan @ Texas State | +14.0 | +1.9 | -12.1 | same (Brad Jackson) | same (Broc Lowry) |
+| Arizona State @ Washington | +9.5 | +4.6 | -4.9 | same (Demond Williams Jr.) | same (Jake Fette) |
+| Delaware @ Miami (OH) | -3.0 | +2.2 | +5.2 | **changed last game** (Drew Bellisari) | same (Nick Minicucci) |
+| Toledo @ Georgia Southern | +10.5 | +5.5 | -5.0 | same (Max Johnson) | same (John Alan Richter) |
